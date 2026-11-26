@@ -1,0 +1,12 @@
+{
+  "versione": "0.1.1",
+  "data": "2026-11-26",
+  "note": "aggiornamento del nodo da sé: il tentacolo legge il manifesto, verifica l'impronta, si sostituisce e fa ripartire il servizio; nuovi strumenti procuràbili (FFmpeg) e versione dell'agente visibile",
+  "piattaforme": {
+    "windows-amd64": {
+      "url": "https://github.com/subsensation/tentacolo-dist/releases/download/v0.1.1/tentacolo-windows-amd64.exe",
+      "sha256": "9aa974dea86deb6b63cac80d4b45347a3ef65734a86d06057db30d9ea40679f1",
+      "byte": 8279040
+    }
+  }
+}
