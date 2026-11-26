@@ -1,12 +1,12 @@
 {
-  "versione": "0.1.2",
+  "versione": "0.1.3",
   "data": "2026-11-26",
-  "note": "comandi sul nodo: tentacolo strumenti e tentacolo aggiorna, per lavorare sul computer senza passare dal centro",
+  "note": "Browser con finestra per le vidimazioni: codice QR, accessi con verifica. Il resto resta senza finestra.",
   "piattaforme": {
     "windows-amd64": {
-      "url": "https://github.com/subsensation/tentacolo-dist/releases/download/v0.1.2/tentacolo-windows-amd64.exe",
-      "sha256": "ce69ee8a47a7b155f451c085d39be9dec90215af61ae7b246391e6d49e6ee7f8",
-      "byte": 8283136
+      "url": "https://github.com/subsensation/tentacolo-dist/releases/download/v0.1.3/tentacolo-windows-amd64.exe",
+      "sha256": "40aac8547e40bf75cad582923af34cca9195679cb8c4d6332b463e778f917209",
+      "byte": 8284672
     }
   }
 }
