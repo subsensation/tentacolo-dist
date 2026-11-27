@@ -1,12 +1,12 @@
 {
-  "versione": "0.1.5",
-  "data": "2026-11-26",
-  "note": "Browser: azioni digita, fuoco e cdp per i campi ricchi (WhatsApp Web, posta).",
+  "versione": "0.1.12",
+  "data": "2026-11-27",
+  "note": "Lavori lunghi senza tetto di tempo (avvia, stato, uscita, ferma, elenco), trasferimenti a pezzi oltre gli 8 MB, parametri anche nel corpo del POST.",
   "piattaforme": {
     "windows-amd64": {
-      "url": "https://github.com/subsensation/tentacolo-dist/releases/download/v0.1.5/tentacolo-windows-amd64.exe",
-      "sha256": "919f9bf6bc605ed149a75da19fdf7f86773562d92d900a10088cb820757aaa0a",
-      "byte": 8289280
+      "url": "https://github.com/subsensation/tentacolo-dist/releases/download/v0.1.12/tentacolo-windows-amd64.exe",
+      "sha256": "43bcb56736f0455ce4fb6f27df6083ffdadfff53aa97e675397caaaf71f4a201",
+      "byte": 8341504
     }
   }
 }
